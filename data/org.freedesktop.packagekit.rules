@@ -1,0 +1,11 @@
+// Allow users in the "wheel" group to refresh the package cache
+// without authentication, regardless of session type (local or remote).
+//
+// Install to: /usr/share/polkit-1/rules.d/49-packagekit-refresh.rules
+//
+polkit.addRule(function(action, subject) {
+    if (action.id == "org.freedesktop.packagekit.system-sources-refresh" &&
+        subject.isInGroup("wheel")) {
+        return polkit.Result.YES;
+    }
+});

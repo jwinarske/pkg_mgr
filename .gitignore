@@ -1,0 +1,24 @@
+# Dart
+.dart_tool/
+.packages
+pubspec.lock
+
+# Build artifacts
+*.o
+*.so
+*.so.*
+*.a
+*.dylib
+*.dll
+build/
+third_party/*/build/
+
+# Clangd cache
+.cache/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+*~
